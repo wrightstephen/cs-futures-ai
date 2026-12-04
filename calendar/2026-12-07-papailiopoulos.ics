@@ -6,13 +6,28 @@ METHOD:PUBLISH
 X-WR-CALNAME:CS Futures in the Age of AI
 BEGIN:VEVENT
 UID:2026-12-07-papailiopoulos@cs-futures-ai.wisc.edu
-DTSTAMP:20261113T222401Z
+DTSTAMP:20261204T164908Z
 DTSTART:20261207T153000Z
 DTEND:20261207T170000Z
 SUMMARY:Dimitris Papailiopoulos: The Golden Age of Asking Questions
 DESCRIPTION:CS Futures in the Age of AI seminar series\, hosted by the CS A
- I Council.\nSpeaker: Dimitris Papailiopoulos\n\nhttps://wrightstephen.gith
- ub.io/cs-futures-ai/#2026-12-07-papailiopoulos
+ I Council.\nSpeaker: Dimitris Papailiopoulos\n\nAbstract: Over the past fe
+ w months\, agents have changed the way I do research by collapsing the dis
+ tance between a question and an experiment. Ideas that used to die under t
+ he technical burden of setting up experiments are now testable in days\, o
+ ften by one person\, several agents\, and a laptop. In this talk I'll walk
+  through a few side projects I worked on since February: training the smal
+ lest transformer that can do 10-digit addition\, a backdoor that obliterat
+ es a model by changing 7 neurons and building the first trained computer t
+ hat is a transformer. Then I'll share what happened when I turned the AI D
+ eath Star to older longstanding open questions that used to torment me as 
+ a grad student. I'll share my thoughts on the type of research agents seem
+  to enable\, and why taste and the ability to verify become the scarce res
+ ource as execution becomes cheap and abundant. I'll close on a question I 
+ don't have a good answer to: we've always trained researchers through tech
+ nical work\, and taste and verification emerge from it. What happens when 
+ most of it becomes automated?\n\nhttps://wrightstephen.github.io/cs-future
+ s-ai/#2026-12-07-papailiopoulos
 LOCATION:WARF Seminar Room\, 7th Floor\, Morgridge Hall\, UW–Madison
 URL:https://wrightstephen.github.io/cs-futures-ai/
 END:VEVENT

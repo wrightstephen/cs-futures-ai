@@ -24,7 +24,7 @@ deal with the challenges and opportunities posed by AI models.
 
 Dimitris Papailiopoulos: "The Golden Age of Asking Questions." WARF Seminar Room, Monday Dec 7, 9:30-11:00a
 website: https://engineering.wisc.edu/directory/profile/dimitris-papailiopoulos/
-
+Abstract: Over the past few months, agents have changed the way I do research by collapsing the distance between a question and an experiment. Ideas that used to die under the technical burden of setting up experiments are now testable in days, often by one person, several agents, and a laptop. In this talk I'll walk through a few side projects I worked on since February: training the smallest transformer that can do 10-digit addition, a backdoor that obliterates a model by changing 7 neurons and building the first trained computer that is a transformer. Then I'll share what happened when I turned the AI Death Star to older longstanding open questions that used to torment me as a grad student. I'll share my thoughts on the type of research agents seem to enable, and why taste and the ability to verify become the scarce resource as execution becomes cheap and abundant. I'll close on a question I don't have a good answer to: we've always trained researchers through technical work, and taste and verification emerge from it. What happens when most of it becomes automated?
 -
 Organized by the CS AI Council. Contact: Steve Wright (swright@cs.wisc.edu)
 
