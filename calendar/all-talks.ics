@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:CS Futures in the Age of AI
 BEGIN:VEVENT
 UID:2026-11-12-sankaralingam@cs-futures-ai.wisc.edu
-DTSTAMP:20261204T164908Z
+DTSTAMP:20261225T105950Z
 DTSTART:20261112T201500Z
 DTEND:20261112T213000Z
 SUMMARY:Karu Sankaralingam: How to Find Meaning in (Systems) Research When 
@@ -19,7 +19,7 @@ URL:https://wrightstephen.github.io/cs-futures-ai/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-20-mutlu@cs-futures-ai.wisc.edu
-DTSTAMP:20261204T164908Z
+DTSTAMP:20261225T105950Z
 DTSTART:20261120T210000Z
 DTEND:20261120T230000Z
 SUMMARY:Bilge Mutlu: What Should I Still Do Myself? Judgment\, labor\, and 
@@ -47,7 +47,7 @@ URL:https://wrightstephen.github.io/cs-futures-ai/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-wright@cs-futures-ai.wisc.edu
-DTSTAMP:20261204T164908Z
+DTSTAMP:20261225T105950Z
 DTSTART:20261203T163000Z
 DTEND:20261203T173000Z
 SUMMARY:Steve Wright: AI and Optimization in 2026: Reflections on a Revolut
@@ -69,7 +69,7 @@ URL:https://wrightstephen.github.io/cs-futures-ai/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-07-papailiopoulos@cs-futures-ai.wisc.edu
-DTSTAMP:20261204T164908Z
+DTSTAMP:20261225T105950Z
 DTSTART:20261207T153000Z
 DTEND:20261207T170000Z
 SUMMARY:Dimitris Papailiopoulos: The Golden Age of Asking Questions
@@ -91,6 +91,44 @@ DESCRIPTION:CS Futures in the Age of AI seminar series\, hosted by the CS A
  nical work\, and taste and verification emerge from it. What happens when 
  most of it becomes automated?\n\nhttps://wrightstephen.github.io/cs-future
  s-ai/#2026-12-07-papailiopoulos
+LOCATION:WARF Seminar Room\, 7th Floor\, Morgridge Hall\, UW–Madison
+URL:https://wrightstephen.github.io/cs-futures-ai/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-cai@cs-futures-ai.wisc.edu
+DTSTAMP:20261225T105950Z
+DTSTART:20270212T200000Z
+DTEND:20270212T213000Z
+SUMMARY:Jin-Yi Cai: The AI apocalypse in TCS: A Personal Take
+DESCRIPTION:CS Futures in the Age of AI seminar series\, hosted by the CS A
+ I Council.\nSpeaker: Jin-Yi Cai\n\nAbstract: The original meaning of apoca
+ lypse is a revelation or unveiling of hidden divine truth\, although nowad
+ ays it usually refers to a catastrophic disaster or the end of the world. 
+ What AI did to Theoretical Computer Science recently is nothing short of t
+ hat (although you can take either meaning of the word). In this talk I wou
+ ld like to discuss some of the most incredible results (of course limited 
+ by my knowledge and biased by my taste). Not confident to offer any predic
+ tions\, I would like to share some of our experiences coping with the aval
+ anche\, in particular\, with the Anthropic quantum lattice algorithm. We s
+ how that if any positive amount of noise is present in the quantum computa
+ tion\, the algorithm fails spectacularly. If used to attack ML-KEM-512 (NI
+ ST's standardized lattice-based cryptographic scheme) with noise probabili
+ ty p > 0\, the algorithm runs in time > exp(p × 2⁸⁴⁸⁶⁷). (From 
+ the Big Bang to now\, there have been roughly 2²⁰² units of Planck tim
+ e.) (This talk is about joint work with Zhuxiao Tang and Robert Threlfall.
+ )\n\nhttps://wrightstephen.github.io/cs-futures-ai/#2027-02-12-cai
+LOCATION:WARF Seminar Room\, 7th Floor\, Morgridge Hall\, UW–Madison
+URL:https://wrightstephen.github.io/cs-futures-ai/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-goyal@cs-futures-ai.wisc.edu
+DTSTAMP:20261225T105950Z
+DTSTART:20270216T193000Z
+DTEND:20270216T210000Z
+SUMMARY:Rishab Goyal: Title TBA
+DESCRIPTION:CS Futures in the Age of AI seminar series\, hosted by the CS A
+ I Council.\nSpeaker: Rishab Goyal\n\nhttps://wrightstephen.github.io/cs-fu
+ tures-ai/#2027-02-16-goyal
 LOCATION:WARF Seminar Room\, 7th Floor\, Morgridge Hall\, UW–Madison
 URL:https://wrightstephen.github.io/cs-futures-ai/
 END:VEVENT

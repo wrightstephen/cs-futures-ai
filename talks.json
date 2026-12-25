@@ -42,6 +42,26 @@
       "start": "09:30",
       "end": "11:00",
       "abstract": "Over the past few months, agents have changed the way I do research by collapsing the distance between a question and an experiment. Ideas that used to die under the technical burden of setting up experiments are now testable in days, often by one person, several agents, and a laptop. In this talk I'll walk through a few side projects I worked on since February: training the smallest transformer that can do 10-digit addition, a backdoor that obliterates a model by changing 7 neurons and building the first trained computer that is a transformer. Then I'll share what happened when I turned the AI Death Star to older longstanding open questions that used to torment me as a grad student. I'll share my thoughts on the type of research agents seem to enable, and why taste and the ability to verify become the scarce resource as execution becomes cheap and abundant. I'll close on a question I don't have a good answer to: we've always trained researchers through technical work, and taste and verification emerge from it. What happens when most of it becomes automated?"
+    },
+    {
+      "id": "2027-02-12-cai",
+      "speaker": "Jin-Yi Cai",
+      "speaker_url": "https://pages.cs.wisc.edu/~jyc/",
+      "title": "The AI apocalypse in TCS: A Personal Take",
+      "date": "2027-02-12",
+      "start": "14:00",
+      "end": "15:30",
+      "abstract": "The original meaning of apocalypse is a revelation or unveiling of hidden divine truth, although nowadays it usually refers to a catastrophic disaster or the end of the world. What AI did to Theoretical Computer Science recently is nothing short of that (although you can take either meaning of the word). In this talk I would like to discuss some of the most incredible results (of course limited by my knowledge and biased by my taste). Not confident to offer any predictions, I would like to share some of our experiences coping with the avalanche, in particular, with the Anthropic quantum lattice algorithm. We show that if any positive amount of noise is present in the quantum computation, the algorithm fails spectacularly. If used to attack ML-KEM-512 (NIST's standardized lattice-based cryptographic scheme) with noise probability p > 0, the algorithm runs in time > exp(p × 2⁸⁴⁸⁶⁷). (From the Big Bang to now, there have been roughly 2²⁰² units of Planck time.) (This talk is about joint work with Zhuxiao Tang and Robert Threlfall.)"
+    },
+    {
+      "id": "2027-02-16-goyal",
+      "speaker": "Rishab Goyal",
+      "speaker_url": "https://pages.cs.wisc.edu/~rishab/",
+      "title": "Title TBA",
+      "date": "2027-02-16",
+      "start": "13:30",
+      "end": "15:00",
+      "abstract": ""
     }
   ]
 }

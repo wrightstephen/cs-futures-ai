@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UW-Madison CS//CS Futures in the Age of AI//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CS Futures in the Age of AI
+BEGIN:VEVENT
+UID:2027-02-16-goyal@cs-futures-ai.wisc.edu
+DTSTAMP:20261225T105950Z
+DTSTART:20270216T193000Z
+DTEND:20270216T210000Z
+SUMMARY:Rishab Goyal: Title TBA
+DESCRIPTION:CS Futures in the Age of AI seminar series\, hosted by the CS A
+ I Council.\nSpeaker: Rishab Goyal\n\nhttps://wrightstephen.github.io/cs-fu
+ tures-ai/#2027-02-16-goyal
+LOCATION:WARF Seminar Room\, 7th Floor\, Morgridge Hall\, UW–Madison
+URL:https://wrightstephen.github.io/cs-futures-ai/
+END:VEVENT
+END:VCALENDAR

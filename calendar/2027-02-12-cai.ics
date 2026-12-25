@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UW-Madison CS//CS Futures in the Age of AI//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CS Futures in the Age of AI
+BEGIN:VEVENT
+UID:2027-02-12-cai@cs-futures-ai.wisc.edu
+DTSTAMP:20261225T105950Z
+DTSTART:20270212T200000Z
+DTEND:20270212T213000Z
+SUMMARY:Jin-Yi Cai: The AI apocalypse in TCS: A Personal Take
+DESCRIPTION:CS Futures in the Age of AI seminar series\, hosted by the CS A
+ I Council.\nSpeaker: Jin-Yi Cai\n\nAbstract: The original meaning of apoca
+ lypse is a revelation or unveiling of hidden divine truth\, although nowad
+ ays it usually refers to a catastrophic disaster or the end of the world. 
+ What AI did to Theoretical Computer Science recently is nothing short of t
+ hat (although you can take either meaning of the word). In this talk I wou
+ ld like to discuss some of the most incredible results (of course limited 
+ by my knowledge and biased by my taste). Not confident to offer any predic
+ tions\, I would like to share some of our experiences coping with the aval
+ anche\, in particular\, with the Anthropic quantum lattice algorithm. We s
+ how that if any positive amount of noise is present in the quantum computa
+ tion\, the algorithm fails spectacularly. If used to attack ML-KEM-512 (NI
+ ST's standardized lattice-based cryptographic scheme) with noise probabili
+ ty p > 0\, the algorithm runs in time > exp(p × 2⁸⁴⁸⁶⁷). (From 
+ the Big Bang to now\, there have been roughly 2²⁰² units of Planck tim
+ e.) (This talk is about joint work with Zhuxiao Tang and Robert Threlfall.
+ )\n\nhttps://wrightstephen.github.io/cs-futures-ai/#2027-02-12-cai
+LOCATION:WARF Seminar Room\, 7th Floor\, Morgridge Hall\, UW–Madison
+URL:https://wrightstephen.github.io/cs-futures-ai/
+END:VEVENT
+END:VCALENDAR

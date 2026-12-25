@@ -25,6 +25,32 @@ deal with the challenges and opportunities posed by AI models.
 Dimitris Papailiopoulos: "The Golden Age of Asking Questions." WARF Seminar Room, Monday Dec 7, 9:30-11:00a
 website: https://engineering.wisc.edu/directory/profile/dimitris-papailiopoulos/
 Abstract: Over the past few months, agents have changed the way I do research by collapsing the distance between a question and an experiment. Ideas that used to die under the technical burden of setting up experiments are now testable in days, often by one person, several agents, and a laptop. In this talk I'll walk through a few side projects I worked on since February: training the smallest transformer that can do 10-digit addition, a backdoor that obliterates a model by changing 7 neurons and building the first trained computer that is a transformer. Then I'll share what happened when I turned the AI Death Star to older longstanding open questions that used to torment me as a grad student. I'll share my thoughts on the type of research agents seem to enable, and why taste and the ability to verify become the scarce resource as execution becomes cheap and abundant. I'll close on a question I don't have a good answer to: we've always trained researchers through technical work, and taste and verification emerge from it. What happens when most of it becomes automated?
+
+Jin-Yi Cai: "The AI apocalypse in TCS: A Personal Take."  WARF Seminar
+Room, Friday Feb 12, 2027, 2:00-3:30p
+website:https://pages.cs.wisc.edu/~jyc/ Abstract: The original meaning
+of apocalypse is a revelation of unveiling of hidden divine truth,
+although nowadays it usually refers to a catastrophic disaster or the
+end of the world.  What AI did to Theoretical Computer Science
+recently is nothing short of that (although you can take either
+meaning of the word).  In this talk I would like to discuss some of
+the most incredible results (of course limited by my knowledge and
+biased by my taste). Not confident to offer any predictions, I would
+like to share some of our experiences coping with the avalanche, in
+particular, with the Anthropic quantum lattice algorithm.  We show
+that if any positive amount of noise is present in the quantum
+computation, the algorithm fails spectacularly.  If used to attack
+ML-KEM-512 (NIST's standardized lattice-based cryptographic scheme)
+with noise probability p>0, the algorithm runs in time $>\exp(p *
+2^{84867}).  (From the Big Bang to now, there have been roughly
+$2^{202}$ units of Planck time.)  (This talk is about joint work with
+Zhuxiao Tang and Robert Threlfall.)
+
+Rishab Goyal: TBD.
+WARF Seminar
+Room, Tuesday Feb 16, 2027, 1:30-3:00.
+Abstract: TBD
+
 -
 Organized by the CS AI Council. Contact: Steve Wright (swright@cs.wisc.edu)
 
